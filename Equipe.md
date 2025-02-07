@@ -1,6 +1,6 @@
 ## 📌 Equipe de desenvolvimento
 
-### Graças a vontade dessas pessoas que conseguimos enfrentar e superar as dificuldadas e conflitos que surgiram durante todo o desenvolvimento. Muito Obrigado a todos!### 
+### Graças a vontade dessas pessoas que conseguimos enfrentar e superar as dificuldadas e conflitos que surgiram durante todo o desenvolvimento. Muito Obrigado a todos!
 ---
 
 ### 👑 Diretores
@@ -34,4 +34,4 @@
 - **Miguel**  
 
 
-### A todos vocês, o meu grande agradecimento!### 
+### A todos vocês, o meu grande agradecimento!
