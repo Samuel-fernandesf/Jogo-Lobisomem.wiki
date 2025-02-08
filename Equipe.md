@@ -1,6 +1,6 @@
 # Equipe de desenvolvimento
 
-## Graças a vontade dessas pessoas que conseguimos enfrentar e superar as dificuldadas e conflitos que surgiram durante todo o desenvolvimento. Muito Obrigado a todos!
+Graças a todos os integrantes, entregamos um projeto único e original e que agora, pode servir como inspiração para todos nós!
 ---
 
 # Diretores
