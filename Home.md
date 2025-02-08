@@ -12,9 +12,9 @@ O jogo se passa em um antigo reino europeu assolado por desaparecimentos misteri
 
 ---
 
-## Personagens - *Nem todos estão adicionados, futuramente serão implementados*
+# Personagens - *Nem todos estão adicionados, futuramente serão implementados*
 
-### **Moradores do Reino**
+## **Moradores do Reino**
 
 - **A Peste** - Infecta jogadores, tornando-os "Infestados". Só pode ser morto após três tentativas.
 - **O Infestado** - Sobrevive por três turnos após a infecção. Se morto por um humano, este herda a infecção; se morto por uma criatura, ela morre.
@@ -30,7 +30,7 @@ O jogo se passa em um antigo reino europeu assolado por desaparecimentos misteri
 - **Os Irmãos Siameses** - Dois jogadores ligados; se um morre, o outro também.
 - **Os Psicóticos** - Alternam entre Assassino e Camponês.
 
-### **Criaturas**
+## **Criaturas**
 
 - **A Condessa** - Converte jogadores em vampiros e busca eliminar os outros.
 - **O Vampiro** - Escolhe um jogador para matar por turno.
