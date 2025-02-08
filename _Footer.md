@@ -1,1 +1,1 @@
-![Footer](https://imgur.com/9HEtGq9)
+![](https://imgur.com/a/RZmKCdH)
