@@ -5,7 +5,7 @@ Graças a todos os integrantes, entregamos um projeto único e original e que ag
 
 # Diretores
 
-## Gerais
+## 👑 Gerais
 - **Yagor Vitor**  
 - **Luiz Leli**  
 
