@@ -13,7 +13,7 @@ O jogo se passa em um antigo reino europeu assolado por desaparecimentos misteri
 ---
 
 # Personagens
-Em fase de implementação, nem todos podem estar funcionando.
+Em fase de implementação, nem todos estão funcionando.
 
 ## **Moradores do Reino**
 
