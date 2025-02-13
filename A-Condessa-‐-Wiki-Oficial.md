@@ -1,4 +1,3 @@
-# A Condessa - Wiki Oficial
 
 ## Introdução
 
