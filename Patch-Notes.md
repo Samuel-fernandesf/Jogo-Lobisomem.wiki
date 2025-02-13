@@ -1,4 +1,3 @@
-# Patch Notes
 Inicio da documentação: a partir da versão base do jogo, ou seja, 1.0.0. Aqui serão documentados detalhadamente(ou quase) mudanças no jogo. Detalhe, só serão consideradas mudanças de fato a partir do momento que estiverem na branch principal.
 
 
