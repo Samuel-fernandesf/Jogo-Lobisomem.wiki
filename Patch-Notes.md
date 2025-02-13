@@ -16,3 +16,8 @@ Inicio da documentação: a partir da versão base do jogo, ou seja, 1.0.0. Aqui
 - Condessa agora apenas transforma novas pessoas em vampiros independente de seu papel dentro do jogo, exceto outros vampiros (obviamente). Tem 50% de chance de transformar também.<br>
 - Adicionado responsividade básica para telas menores como de celulares.
 
+### Versão 1.0.4 - Session e botões.
+- Agora, todo fim de jogo a session só limpa apenas a fila de ações dos players, não limpando ela inteira, melhorando a experiência dos usuários.<br>
+- Adição de nova mecânica de botões, agora é possivel jogar sem selecionar um alvo, o que permite os matadores terem melhores estrátegias.
+
+
