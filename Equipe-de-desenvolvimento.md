@@ -1,5 +1,3 @@
-# Equipe de desenvolvimento
-
 Graças a todos os integrantes, entregamos um projeto único e original e que agora, pode servir como inspiração para todos nós!
 ---
 
